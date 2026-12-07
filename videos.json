@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "OIKeuQbW2rU",
+      "title": "🔴CANLI | FORTNITE INFINITE SEZON 1 | LOOP ADASI | SONSUZLUĞA İLK ADIM | #MERDO",
+      "published": "2026-12-07T15:55:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/OIKeuQbW2rU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OIKeuQbW2rU",
+      "exact": true
+    },
+    {
+      "id": "NxfGL41bQ1g",
+      "title": "🔴CANLI | ROB RUN | SOYGUN ZAMANI | LAMBORGHİNİ PEŞİNDEYİZ | #MERDO",
+      "published": "2026-12-06T19:48:44+00:00",
+      "thumb": "https://i.ytimg.com/vi/NxfGL41bQ1g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NxfGL41bQ1g",
+      "exact": true
+    },
     {
       "id": "FoTd3xlIHuc",
       "title": "CANLI | FORTNITE SONSUZLUK ÇAĞI BAŞLADI | INFINITE SEZON 1 | İLK GÜN | #MERDO",
@@ -81,22 +97,6 @@
       "published": "2026-12-02T09:35:21+00:00",
       "thumb": "https://i.ytimg.com/vi/dJjYTplsGrk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dJjYTplsGrk",
-      "exact": true
-    },
-    {
-      "id": "d_Ll09CLtEE",
-      "title": "🔴CANLI | FORTINE | GÜN 3 | 2. TOKE ARAMA ÇALIŞMALARI | #DERDOLAR",
-      "published": "2026-12-01T18:52:49+00:00",
-      "thumb": "https://i.ytimg.com/vi/d_Ll09CLtEE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=d_Ll09CLtEE",
-      "exact": true
-    },
-    {
-      "id": "5-Wl-Mo0MqE",
-      "title": "🔴CANLI | ROB RUN | GÜN 1 | SIFIRDAN ZENGİNLİĞE | #MERDO",
-      "published": "2026-12-01T22:51:37+00:00",
-      "thumb": "https://i.ytimg.com/vi/5-Wl-Mo0MqE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5-Wl-Mo0MqE",
       "exact": true
     }
   ]
