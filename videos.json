@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
@@ -9,6 +9,14 @@
       "published": "2026-12-07T15:55:32+00:00",
       "thumb": "https://i.ytimg.com/vi/OIKeuQbW2rU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=OIKeuQbW2rU",
+      "exact": true
+    },
+    {
+      "id": "t8lphWG8U4E",
+      "title": "🔴CANLI | ROB RUN | SOYGUN ZAMANI | LAMBORGHİNİ PEŞİNDEYİZ | #MERDO",
+      "published": "2026-12-08T03:05:42+00:00",
+      "thumb": "https://i.ytimg.com/vi/t8lphWG8U4E/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=t8lphWG8U4E",
       "exact": true
     },
     {
@@ -89,14 +97,6 @@
       "published": "2026-12-02T14:55:18+00:00",
       "thumb": "https://i.ytimg.com/vi/snEOygiNbl0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=snEOygiNbl0",
-      "exact": true
-    },
-    {
-      "id": "dJjYTplsGrk",
-      "title": "Fortnite 2. Token hanemize hayırlı olsun #fortnite #fortniteclips",
-      "published": "2026-12-02T09:35:21+00:00",
-      "thumb": "https://i.ytimg.com/vi/dJjYTplsGrk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=dJjYTplsGrk",
       "exact": true
     }
   ]
