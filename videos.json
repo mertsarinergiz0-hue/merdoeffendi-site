@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "YhNlVfbF9Zo",
+      "title": "🔴CANLI | ROB RUN | SOYGUN ZAMANI | LAMBORGHİNİ PEŞİNDEYİZ | #MERDO",
+      "published": "2026-12-09T09:38:57+00:00",
+      "thumb": "https://i.ytimg.com/vi/YhNlVfbF9Zo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YhNlVfbF9Zo",
+      "exact": true
+    },
     {
       "id": "OIKeuQbW2rU",
       "title": "🔴CANLI | FORTNITE INFINITE SEZON 1 | LOOP ADASI | SONSUZLUĞA İLK ADIM | #MERDO",
@@ -89,14 +97,6 @@
       "published": "2026-12-02T22:54:32+00:00",
       "thumb": "https://i.ytimg.com/vi/JrGcOgEpad4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JrGcOgEpad4",
-      "exact": true
-    },
-    {
-      "id": "snEOygiNbl0",
-      "title": "🔴CANLI | ROB RUN | GÜN 2 | SIFIRDAN ZENGİNLİĞE | #MERDO",
-      "published": "2026-12-02T14:55:18+00:00",
-      "thumb": "https://i.ytimg.com/vi/snEOygiNbl0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=snEOygiNbl0",
       "exact": true
     }
   ]
