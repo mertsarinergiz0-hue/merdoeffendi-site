@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "emK7lp4-7nY",
+      "title": "🔴 ROB RUN CANLI | Bir Lambo Meselemiz var | Türkçe | #MERDO",
+      "published": "2026-12-15T21:58:49+00:00",
+      "thumb": "https://i.ytimg.com/vi/emK7lp4-7nY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=emK7lp4-7nY",
+      "exact": true
+    },
     {
       "id": "5xdtunqR7FQ",
       "title": "🔴 FORTNİTE  | ÇEKİLİŞ GÜNÜ !  | 1 ADET TOKEN VERİYORUM  | #MERDO",
@@ -89,14 +97,6 @@
       "published": "2026-12-10T10:56:39+00:00",
       "thumb": "https://i.ytimg.com/vi/mfS7Ewx8too/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mfS7Ewx8too",
-      "exact": true
-    },
-    {
-      "id": "YhNlVfbF9Zo",
-      "title": "🔴CANLI | ROB RUN | SOYGUN ZAMANI | LAMBORGHİNİ PEŞİNDEYİZ | #MERDO",
-      "published": "2026-12-09T09:38:57+00:00",
-      "thumb": "https://i.ytimg.com/vi/YhNlVfbF9Zo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YhNlVfbF9Zo",
       "exact": true
     }
   ]
