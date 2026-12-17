@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "vP6fXJren0g",
+      "title": "🔴 ROB RUN CANLI | Müzeyi Soyduk, Sıra Bankada | #MERDO",
+      "published": "2026-12-17T07:43:36+00:00",
+      "thumb": "https://i.ytimg.com/vi/vP6fXJren0g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vP6fXJren0g",
+      "exact": true
+    },
+    {
+      "id": "Qqy8Q8r-NMk",
+      "title": "ROB RUN HIZLI BİR MÜZE SOYGUNU",
+      "published": "2026-12-16T18:15:45+00:00",
+      "thumb": "https://i.ytimg.com/vi/Qqy8Q8r-NMk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Qqy8Q8r-NMk",
+      "exact": true
+    },
     {
       "id": "emK7lp4-7nY",
       "title": "🔴 ROB RUN CANLI | Bir Lambo Meselemiz var | Türkçe | #MERDO",
@@ -81,22 +97,6 @@
       "published": "2026-12-10T23:03:35+00:00",
       "thumb": "https://i.ytimg.com/vi/Mk4VmMzG1gc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Mk4VmMzG1gc",
-      "exact": true
-    },
-    {
-      "id": "NSo3zBC21Vw",
-      "title": "🔴CANLI | FORTNITE INFINITE | SEZON 1 BAŞLADI | SONSUZ DÖNGÜDEYİZ | #MERDO",
-      "published": "2026-12-10T12:01:18+00:00",
-      "thumb": "https://i.ytimg.com/vi/NSo3zBC21Vw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NSo3zBC21Vw",
-      "exact": true
-    },
-    {
-      "id": "mfS7Ewx8too",
-      "title": "🔴CANLI | THE OUTLAST TRIALS | GECE YARISI DENEYLERİ | SAĞ ÇIKABİLECEK MİYİZ? | #MERDO",
-      "published": "2026-12-10T10:56:39+00:00",
-      "thumb": "https://i.ytimg.com/vi/mfS7Ewx8too/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=mfS7Ewx8too",
       "exact": true
     }
   ]
