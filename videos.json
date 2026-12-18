@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "Wnd-C4crBtY",
+      "title": "🔴 FORTNITE CANLI | DOCTOR DOOM GELDİ! | ULTRA DOOM OLMAYA ÇALIŞIYORUZ | #MERDO",
+      "published": "2026-12-18T08:42:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/Wnd-C4crBtY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Wnd-C4crBtY",
+      "exact": true
+    },
     {
       "id": "vP6fXJren0g",
       "title": "🔴 ROB RUN CANLI | Müzeyi Soyduk, Sıra Bankada | #MERDO",
@@ -89,14 +97,6 @@
       "published": "2026-12-10T19:37:49+00:00",
       "thumb": "https://i.ytimg.com/vi/zMMXobMOyJo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=zMMXobMOyJo",
-      "exact": true
-    },
-    {
-      "id": "Mk4VmMzG1gc",
-      "title": "Fortnite Token kazanma şansı #fortnite #fortnitetürkiye #fortniteclips",
-      "published": "2026-12-10T23:03:35+00:00",
-      "thumb": "https://i.ytimg.com/vi/Mk4VmMzG1gc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Mk4VmMzG1gc",
       "exact": true
     }
   ]
