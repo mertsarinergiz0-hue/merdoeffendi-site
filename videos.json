@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "DBTgAc-nKfQ",
+      "title": "🔴 FORTNITE AVENGERS DOOMSDAY | Yeni Marvel Haritası | Türkçe Canlı | #MERDO",
+      "published": "2026-12-20T10:08:31+00:00",
+      "thumb": "https://i.ytimg.com/vi/DBTgAc-nKfQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DBTgAc-nKfQ",
+      "exact": true
+    },
     {
       "id": "Wnd-C4crBtY",
       "title": "🔴 FORTNITE CANLI | DOCTOR DOOM GELDİ! | ULTRA DOOM OLMAYA ÇALIŞIYORUZ | #MERDO",
@@ -89,14 +97,6 @@
       "published": "2026-12-11T14:17:55+00:00",
       "thumb": "https://i.ytimg.com/vi/tXtBf_hMqkk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=tXtBf_hMqkk",
-      "exact": true
-    },
-    {
-      "id": "zMMXobMOyJo",
-      "title": "🔴CANLI | ROB RUN | SOYGUN ZAMANI | LAMBORGHİNİ PEŞİNDEYİZ | #MERDO",
-      "published": "2026-12-10T19:37:49+00:00",
-      "thumb": "https://i.ytimg.com/vi/zMMXobMOyJo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zMMXobMOyJo",
       "exact": true
     }
   ]
