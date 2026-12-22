@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "gUAJlIOP14U",
+      "title": "🔴 FORTNITE AVENGERS DOOMSDAY | Yeni Marvel Haritası | Türkçe Canlı | #MERDO",
+      "published": "2026-12-21T18:45:54+00:00",
+      "thumb": "https://i.ytimg.com/vi/gUAJlIOP14U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gUAJlIOP14U",
+      "exact": true
+    },
     {
       "id": "DBTgAc-nKfQ",
       "title": "🔴 FORTNITE AVENGERS DOOMSDAY | Yeni Marvel Haritası | Türkçe Canlı | #MERDO",
@@ -89,14 +97,6 @@
       "published": "2026-12-11T16:57:23+00:00",
       "thumb": "https://i.ytimg.com/vi/XQddSRfkQco/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XQddSRfkQco",
-      "exact": true
-    },
-    {
-      "id": "tXtBf_hMqkk",
-      "title": "Fortnite Token çekilişi, hesap KOMPLE devredilecek #fortnite #fortniteturkiye",
-      "published": "2026-12-11T14:17:55+00:00",
-      "thumb": "https://i.ytimg.com/vi/tXtBf_hMqkk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tXtBf_hMqkk",
       "exact": true
     }
   ]
