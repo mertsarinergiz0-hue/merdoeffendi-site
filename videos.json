@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "channelId": "UCq8j_Xo8-hmNrzlkYPcbSig",
   "channelUrl": "https://www.youtube.com/channel/UCq8j_Xo8-hmNrzlkYPcbSig",
   "videos": [
+    {
+      "id": "h-o7zsNJti8",
+      "title": "🔴 ROB RUN -  2 ALTIN 3 MOR ANAHTAR SOYGUNU  | #MERDO",
+      "published": "2026-12-27T06:13:47+00:00",
+      "thumb": "https://i.ytimg.com/vi/h-o7zsNJti8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=h-o7zsNJti8",
+      "exact": true
+    },
     {
       "id": "gUAJlIOP14U",
       "title": "🔴 Biraz Rob Run Biraz Sohbet | Canlı Yayın #MERDO",
@@ -89,14 +97,6 @@
       "published": "2026-12-11T19:07:11+00:00",
       "thumb": "https://i.ytimg.com/vi/mfQwv1QYlFg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mfQwv1QYlFg",
-      "exact": true
-    },
-    {
-      "id": "XQddSRfkQco",
-      "title": "Fortnite Token çekilişi #fortnite #fortniteturkiye",
-      "published": "2026-12-11T16:57:23+00:00",
-      "thumb": "https://i.ytimg.com/vi/XQddSRfkQco/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=XQddSRfkQco",
       "exact": true
     }
   ]
